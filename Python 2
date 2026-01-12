@@ -1,0 +1,30 @@
+# Simple Voting System
+
+candidates = ["Amit", "Rohit", "Suman"]
+votes = [0, 0, 0]
+
+print("Welcome to Voting System")
+print("Candidates:")
+
+for i in range(len(candidates)):
+    print(f"{i+1}. {candidates[i]}")
+
+while True:
+    choice = input("Enter candidate number to vote (or 'q' to quit): ")
+
+    if choice.lower() == 'q':
+        break
+
+    if choice.isdigit():
+        vote = int(choice)
+        if 1 <= vote <= len(candidates):
+            votes[vote - 1] += 1
+            print("Vote cast successfully 👍")
+        else:
+            print("Invalid candidate number ❌")
+    else:
+        print("Please enter a number or 'q'")
+
+print("\n--- Voting Result ---")
+for i in range(len(candidates)):
+    print(f"{candidates[i]} : {votes[i]} votes")
