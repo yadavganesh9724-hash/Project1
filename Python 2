@@ -1,4 +1,4 @@
-# Simple Voting System
+# Simple Voting System good f2
 
 candidates = ["Amit", "Rohit", "Suman"]
 votes = [0, 0, 0]
